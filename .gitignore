@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Data downloaded or produced by ingestion (large, re-creatable)
+data/raw/
+data/processed/
+
+# Local secrets and tooling
+.env
+.env.local
+.vercel/
+.DS_Store

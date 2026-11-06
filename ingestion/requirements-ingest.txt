@@ -1,0 +1,5 @@
+# Offline ingestion only. Not installed on Vercel.
+docling>=2.15
+pymupdf>=1.24
+httpx>=0.27
+psycopg[binary]>=3.2

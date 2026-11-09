@@ -1,0 +1,45 @@
+{"id": "q001", "question": "What was Helios Power's net income in FY2023?", "relevant": ["hlpw-fy2023-p4-b1"], "type": "table-lookup"}
+{"id": "q002", "question": "What diluted EPS did Helios Power report for 2023?", "relevant": ["hlpw-fy2023-p4-b1"], "type": "table-lookup"}
+{"id": "q003", "question": "Which segment generated the most revenue for Helios Power in 2023?", "relevant": ["hlpw-fy2023-p5-b3"], "type": "table-lookup"}
+{"id": "q004", "question": "What drove Helios Power's results in fiscal 2023?", "relevant": ["hlpw-fy2023-p3-b1"], "type": "narrative"}
+{"id": "q005", "question": "What are the main risk factors disclosed by Helios Power in the 2023 annual report?", "relevant": ["hlpw-fy2023-p6-b1", "hlpw-fy2023-p6-b2", "hlpw-fy2023-p6-b3"], "type": "narrative"}
+{"id": "q006", "question": "What capital expenditure or guidance did Helios Power give in its 2023 outlook?", "relevant": ["hlpw-fy2023-p7-b1"], "type": "narrative"}
+{"id": "q007", "question": "What was Helios Power's net income in FY2024?", "relevant": ["hlpw-fy2024-p4-b1"], "type": "table-lookup"}
+{"id": "q008", "question": "What diluted EPS did Helios Power report for 2024?", "relevant": ["hlpw-fy2024-p4-b1"], "type": "table-lookup"}
+{"id": "q009", "question": "Which segment generated the most revenue for Helios Power in 2024?", "relevant": ["hlpw-fy2024-p5-b3"], "type": "table-lookup"}
+{"id": "q010", "question": "What drove Helios Power's results in fiscal 2024?", "relevant": ["hlpw-fy2024-p3-b1"], "type": "narrative"}
+{"id": "q011", "question": "What are the main risk factors disclosed by Helios Power in the 2024 annual report?", "relevant": ["hlpw-fy2024-p6-b1", "hlpw-fy2024-p6-b2", "hlpw-fy2024-p6-b3"], "type": "narrative"}
+{"id": "q012", "question": "What capital expenditure or guidance did Helios Power give in its 2024 outlook?", "relevant": ["hlpw-fy2024-p7-b1"], "type": "narrative"}
+{"id": "q013", "question": "How did Helios Power's balance sheet change between FY2023 and FY2024?", "relevant": ["hlpw-fy2024-p5-b1"], "type": "table-lookup"}
+{"id": "q014", "question": "What was Aurelia Bank's net income in FY2023?", "relevant": ["aurb-fy2023-p4-b1"], "type": "table-lookup"}
+{"id": "q015", "question": "What diluted EPS did Aurelia Bank report for 2023?", "relevant": ["aurb-fy2023-p4-b1"], "type": "table-lookup"}
+{"id": "q016", "question": "Which segment generated the most revenue for Aurelia Bank in 2023?", "relevant": ["aurb-fy2023-p5-b3"], "type": "table-lookup"}
+{"id": "q017", "question": "What drove Aurelia Bank's results in fiscal 2023?", "relevant": ["aurb-fy2023-p3-b1"], "type": "narrative"}
+{"id": "q018", "question": "What are the main risk factors disclosed by Aurelia Bank in the 2023 annual report?", "relevant": ["aurb-fy2023-p6-b1", "aurb-fy2023-p6-b2", "aurb-fy2023-p6-b3"], "type": "narrative"}
+{"id": "q019", "question": "What capital expenditure or guidance did Aurelia Bank give in its 2023 outlook?", "relevant": ["aurb-fy2023-p7-b1"], "type": "narrative"}
+{"id": "q020", "question": "What was Aurelia Bank's net income in FY2024?", "relevant": ["aurb-fy2024-p4-b1"], "type": "table-lookup"}
+{"id": "q021", "question": "What diluted EPS did Aurelia Bank report for 2024?", "relevant": ["aurb-fy2024-p4-b1"], "type": "table-lookup"}
+{"id": "q022", "question": "Which segment generated the most revenue for Aurelia Bank in 2024?", "relevant": ["aurb-fy2024-p5-b3"], "type": "table-lookup"}
+{"id": "q023", "question": "What drove Aurelia Bank's results in fiscal 2024?", "relevant": ["aurb-fy2024-p3-b1"], "type": "narrative"}
+{"id": "q024", "question": "What are the main risk factors disclosed by Aurelia Bank in the 2024 annual report?", "relevant": ["aurb-fy2024-p6-b1", "aurb-fy2024-p6-b2", "aurb-fy2024-p6-b3"], "type": "narrative"}
+{"id": "q025", "question": "What capital expenditure or guidance did Aurelia Bank give in its 2024 outlook?", "relevant": ["aurb-fy2024-p7-b1"], "type": "narrative"}
+{"id": "q026", "question": "How did Aurelia Bank's balance sheet change between FY2023 and FY2024?", "relevant": ["aurb-fy2024-p5-b1"], "type": "table-lookup"}
+{"id": "q027", "question": "What was Kestrel Motors' net income in FY2023?", "relevant": ["kstm-fy2023-p4-b1"], "type": "table-lookup"}
+{"id": "q028", "question": "What diluted EPS did Kestrel Motors report for 2023?", "relevant": ["kstm-fy2023-p4-b1"], "type": "table-lookup"}
+{"id": "q029", "question": "Which segment generated the most revenue for Kestrel Motors in 2023?", "relevant": ["kstm-fy2023-p5-b3"], "type": "table-lookup"}
+{"id": "q030", "question": "What drove Kestrel Motors' results in fiscal 2023?", "relevant": ["kstm-fy2023-p3-b1"], "type": "narrative"}
+{"id": "q031", "question": "What are the main risk factors disclosed by Kestrel Motors in the 2023 annual report?", "relevant": ["kstm-fy2023-p6-b1", "kstm-fy2023-p6-b2", "kstm-fy2023-p6-b3"], "type": "narrative"}
+{"id": "q032", "question": "What capital expenditure or guidance did Kestrel Motors give in its 2023 outlook?", "relevant": ["kstm-fy2023-p7-b1"], "type": "narrative"}
+{"id": "q033", "question": "What was Kestrel Motors' net income in FY2024?", "relevant": ["kstm-fy2024-p4-b1"], "type": "table-lookup"}
+{"id": "q034", "question": "What diluted EPS did Kestrel Motors report for 2024?", "relevant": ["kstm-fy2024-p4-b1"], "type": "table-lookup"}
+{"id": "q035", "question": "Which segment generated the most revenue for Kestrel Motors in 2024?", "relevant": ["kstm-fy2024-p5-b3"], "type": "table-lookup"}
+{"id": "q036", "question": "What drove Kestrel Motors' results in fiscal 2024?", "relevant": ["kstm-fy2024-p3-b1"], "type": "narrative"}
+{"id": "q037", "question": "What are the main risk factors disclosed by Kestrel Motors in the 2024 annual report?", "relevant": ["kstm-fy2024-p6-b1", "kstm-fy2024-p6-b2", "kstm-fy2024-p6-b3"], "type": "narrative"}
+{"id": "q038", "question": "What capital expenditure or guidance did Kestrel Motors give in its 2024 outlook?", "relevant": ["kstm-fy2024-p7-b1"], "type": "narrative"}
+{"id": "q039", "question": "How did Kestrel Motors' balance sheet change between FY2023 and FY2024?", "relevant": ["kstm-fy2024-p5-b1"], "type": "table-lookup"}
+{"id": "q040", "question": "Compare the FY2024 net income of Helios Power and Kestrel Motors.", "relevant": ["hlpw-fy2024-p4-b1", "kstm-fy2024-p4-b1"], "type": "cross-document"}
+{"id": "q041", "question": "Which company faced curtailment risk from transmission congestion?", "relevant": ["hlpw-fy2023-p6-b1", "hlpw-fy2024-p6-b1"], "type": "narrative"}
+{"id": "q042", "question": "Which company had an over-the-air recall related to regenerative braking?", "relevant": ["kstm-fy2023-p6-b3", "kstm-fy2024-p6-b3"], "type": "narrative"}
+{"id": "q043", "question": "What was Aurelia Bank's CET1 ratio at the end of 2024?", "relevant": ["aurb-fy2024-p5-b1"], "type": "table-lookup"}
+{"id": "q044", "question": "How many vehicles did Kestrel Motors deliver in 2024?", "relevant": ["kstm-fy2024-p3-b3"], "type": "narrative"}
+{"id": "q045", "question": "Compare storage segment revenue growth at Helios Power between 2023 and 2024.", "relevant": ["hlpw-fy2024-p5-b3"], "type": "table-lookup"}

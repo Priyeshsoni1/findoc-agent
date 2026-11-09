@@ -1,0 +1,342 @@
+{
+  "generated_at": "2026-11-21T15:30:04+00:00",
+  "corpus": "sample",
+  "questions": 45,
+  "tenant": "atlas-fund",
+  "question_types": {
+    "cross-document": 1,
+    "narrative": 21,
+    "table-lookup": 23
+  },
+  "rows": [
+    {
+      "config": "bm25",
+      "label": "BM25 only",
+      "recall_at_5": 0.467,
+      "hit_at_5": 0.467,
+      "mrr": 0.203,
+      "p50_ms": 0.3,
+      "p95_ms": 0.4,
+      "faithfulness": null
+    },
+    {
+      "config": "bm25_ctx",
+      "label": "BM25 + contextual headers",
+      "recall_at_5": 0.8,
+      "hit_at_5": 0.8,
+      "mrr": 0.648,
+      "p50_ms": 0.3,
+      "p95_ms": 0.4,
+      "faithfulness": null
+    }
+  ],
+  "pending": [
+    "vector",
+    "hybrid",
+    "hybrid_ctx",
+    "full"
+  ],
+  "failures": {
+    "bm25": [
+      {
+        "id": "q004",
+        "question": "What drove Helios Power's results in fiscal 2023?",
+        "got": [
+          "hlpw-fy2023-p1-b2",
+          "hlpw-fy2024-p1-b2",
+          "hlpw-fy2023-p2-b1"
+        ]
+      },
+      {
+        "id": "q005",
+        "question": "What are the main risk factors disclosed by Helios Power in the 2023 annual report?",
+        "got": [
+          "hlpw-fy2023-p1-b2",
+          "hlpw-fy2024-p1-b2",
+          "hlpw-fy2023-p2-b1"
+        ]
+      },
+      {
+        "id": "q006",
+        "question": "What capital expenditure or guidance did Helios Power give in its 2023 outlook?",
+        "got": [
+          "hlpw-fy2023-p1-b2",
+          "hlpw-fy2024-p1-b2",
+          "hlpw-fy2023-p3-b2"
+        ]
+      },
+      {
+        "id": "q010",
+        "question": "What drove Helios Power's results in fiscal 2024?",
+        "got": [
+          "hlpw-fy2024-p1-b2",
+          "hlpw-fy2023-p1-b2",
+          "hlpw-fy2023-p2-b1"
+        ]
+      },
+      {
+        "id": "q011",
+        "question": "What are the main risk factors disclosed by Helios Power in the 2024 annual report?",
+        "got": [
+          "hlpw-fy2024-p1-b2",
+          "hlpw-fy2023-p1-b2",
+          "hlpw-fy2023-p2-b1"
+        ]
+      },
+      {
+        "id": "q012",
+        "question": "What capital expenditure or guidance did Helios Power give in its 2024 outlook?",
+        "got": [
+          "hlpw-fy2024-p1-b2",
+          "hlpw-fy2023-p1-b2",
+          "hlpw-fy2023-p3-b2"
+        ]
+      },
+      {
+        "id": "q015",
+        "question": "What diluted EPS did Aurelia Bank report for 2023?",
+        "got": [
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p5-b3"
+        ]
+      },
+      {
+        "id": "q017",
+        "question": "What drove Aurelia Bank's results in fiscal 2023?",
+        "got": [
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p5-b3"
+        ]
+      },
+      {
+        "id": "q018",
+        "question": "What are the main risk factors disclosed by Aurelia Bank in the 2023 annual report?",
+        "got": [
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p5-b3"
+        ]
+      },
+      {
+        "id": "q019",
+        "question": "What capital expenditure or guidance did Aurelia Bank give in its 2023 outlook?",
+        "got": [
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p5-b3"
+        ]
+      },
+      {
+        "id": "q021",
+        "question": "What diluted EPS did Aurelia Bank report for 2024?",
+        "got": [
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p5-b3"
+        ]
+      },
+      {
+        "id": "q023",
+        "question": "What drove Aurelia Bank's results in fiscal 2024?",
+        "got": [
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p5-b3"
+        ]
+      },
+      {
+        "id": "q024",
+        "question": "What are the main risk factors disclosed by Aurelia Bank in the 2024 annual report?",
+        "got": [
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p5-b3"
+        ]
+      },
+      {
+        "id": "q025",
+        "question": "What capital expenditure or guidance did Aurelia Bank give in its 2024 outlook?",
+        "got": [
+          "aurb-fy2024-p1-b2",
+          "aurb-fy2023-p1-b2",
+          "aurb-fy2024-p5-b3"
+        ]
+      },
+      {
+        "id": "q027",
+        "question": "What was Kestrel Motors' net income in FY2023?",
+        "got": [
+          "kstm-fy2023-p1-b2",
+          "kstm-fy2024-p1-b2",
+          "aurb-fy2023-p4-b1"
+        ]
+      },
+      {
+        "id": "q029",
+        "question": "Which segment generated the most revenue for Kestrel Motors in 2023?",
+        "got": [
+          "kstm-fy2023-p1-b2",
+          "kstm-fy2024-p1-b2",
+          "aurb-fy2023-p5-b3"
+        ]
+      },
+      {
+        "id": "q030",
+        "question": "What drove Kestrel Motors' results in fiscal 2023?",
+        "got": [
+          "kstm-fy2023-p1-b2",
+          "kstm-fy2024-p1-b2",
+          "aurb-fy2023-p7-b2"
+        ]
+      },
+      {
+        "id": "q031",
+        "question": "What are the main risk factors disclosed by Kestrel Motors in the 2023 annual report?",
+        "got": [
+          "kstm-fy2023-p1-b2",
+          "kstm-fy2024-p1-b2",
+          "aurb-fy2023-p7-b2"
+        ]
+      },
+      {
+        "id": "q032",
+        "question": "What capital expenditure or guidance did Kestrel Motors give in its 2023 outlook?",
+        "got": [
+          "kstm-fy2023-p1-b2",
+          "kstm-fy2024-p1-b2",
+          "hlpw-fy2023-p3-b2"
+        ]
+      },
+      {
+        "id": "q036",
+        "question": "What drove Kestrel Motors' results in fiscal 2024?",
+        "got": [
+          "kstm-fy2024-p1-b2",
+          "kstm-fy2023-p1-b2",
+          "aurb-fy2023-p7-b2"
+        ]
+      },
+      {
+        "id": "q037",
+        "question": "What are the main risk factors disclosed by Kestrel Motors in the 2024 annual report?",
+        "got": [
+          "kstm-fy2024-p1-b2",
+          "kstm-fy2023-p1-b2",
+          "aurb-fy2024-p5-b3"
+        ]
+      },
+      {
+        "id": "q038",
+        "question": "What capital expenditure or guidance did Kestrel Motors give in its 2024 outlook?",
+        "got": [
+          "kstm-fy2024-p1-b2",
+          "kstm-fy2023-p1-b2",
+          "hlpw-fy2023-p3-b2"
+        ]
+      },
+      {
+        "id": "q040",
+        "question": "Compare the FY2024 net income of Helios Power and Kestrel Motors.",
+        "got": [
+          "kstm-fy2024-p1-b2",
+          "hlpw-fy2024-p1-b2",
+          "kstm-fy2023-p1-b2"
+        ]
+      },
+      {
+        "id": "q044",
+        "question": "How many vehicles did Kestrel Motors deliver in 2024?",
+        "got": [
+          "kstm-fy2024-p1-b2",
+          "kstm-fy2023-p1-b2",
+          "aurb-fy2024-p1-b2"
+        ]
+      }
+    ],
+    "bm25_ctx": [
+      {
+        "id": "q004",
+        "question": "What drove Helios Power's results in fiscal 2023?",
+        "got": [
+          "hlpw-fy2023-p7-b2",
+          "hlpw-fy2023-p2-b2",
+          "hlpw-fy2024-p7-b2"
+        ]
+      },
+      {
+        "id": "q010",
+        "question": "What drove Helios Power's results in fiscal 2024?",
+        "got": [
+          "hlpw-fy2024-p7-b2",
+          "hlpw-fy2024-p2-b2",
+          "hlpw-fy2023-p7-b2"
+        ]
+      },
+      {
+        "id": "q017",
+        "question": "What drove Aurelia Bank's results in fiscal 2023?",
+        "got": [
+          "aurb-fy2023-p7-b2",
+          "aurb-fy2023-p2-b2",
+          "aurb-fy2024-p7-b2"
+        ]
+      },
+      {
+        "id": "q019",
+        "question": "What capital expenditure or guidance did Aurelia Bank give in its 2023 outlook?",
+        "got": [
+          "kstm-fy2023-p7-b1",
+          "hlpw-fy2023-p7-b1",
+          "kstm-fy2024-p7-b1"
+        ]
+      },
+      {
+        "id": "q023",
+        "question": "What drove Aurelia Bank's results in fiscal 2024?",
+        "got": [
+          "aurb-fy2024-p7-b2",
+          "aurb-fy2024-p2-b2",
+          "aurb-fy2023-p7-b2"
+        ]
+      },
+      {
+        "id": "q025",
+        "question": "What capital expenditure or guidance did Aurelia Bank give in its 2024 outlook?",
+        "got": [
+          "kstm-fy2024-p7-b1",
+          "kstm-fy2023-p7-b1",
+          "hlpw-fy2024-p7-b1"
+        ]
+      },
+      {
+        "id": "q030",
+        "question": "What drove Kestrel Motors' results in fiscal 2023?",
+        "got": [
+          "kstm-fy2023-p7-b2",
+          "kstm-fy2023-p2-b2",
+          "kstm-fy2024-p7-b2"
+        ]
+      },
+      {
+        "id": "q036",
+        "question": "What drove Kestrel Motors' results in fiscal 2024?",
+        "got": [
+          "kstm-fy2024-p7-b2",
+          "kstm-fy2024-p2-b2",
+          "kstm-fy2023-p7-b2"
+        ]
+      },
+      {
+        "id": "q044",
+        "question": "How many vehicles did Kestrel Motors deliver in 2024?",
+        "got": [
+          "kstm-fy2024-p6-b1",
+          "kstm-fy2024-p7-b1",
+          "kstm-fy2023-p7-b1"
+        ]
+      }
+    ]
+  }
+}

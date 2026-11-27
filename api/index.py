@@ -23,7 +23,14 @@ from _findoc.retrieval import CONFIGS, retrieve  # noqa: E402
 from _findoc.stores import get_store  # noqa: E402
 from _findoc.tenants import DEMO_TENANTS, sign, verify  # noqa: E402
 
-app = FastAPI(title="FinDoc Intelligence API", version="1.0.0")
+app = FastAPI(
+    title="FinDoc Intelligence API",
+    version="1.0.0",
+    description="Cited Q&A over financial reports: hybrid retrieval, reranking and row-level access control.",
+    docs_url="/api/docs",
+    redoc_url="/api/redoc",
+    openapi_url="/api/openapi.json",
+)
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 router = APIRouter(prefix="/api")
 

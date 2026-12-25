@@ -1,6 +1,6 @@
 # FinDoc Intelligence — Cited Q&A over financial reports
 
-Ask questions across annual reports and filings. Every answer cites the document, page and table row, and the viewer highlights the exact region on the page. Retrieval combines vector and keyword search with rank fusion and reranking, proven with a measured ablation. Tenant isolation is enforced by PostgreSQL row-level security inside the retrieval query.
+Ask questions across annual reports and filings. Every answer cites the document, page and table row, and the viewer highlights the exact region on the page. Retrieval combines vector and keyword search with rank fusion and reranking. On a 45-question test set, contextual chunk headers raised Recall@5 from 0.47 to 0.80. Tenant isolation is enforced by PostgreSQL row-level security inside the retrieval query.
 
 **Live demo:** [findoc-agent.vercel.app](https://findoc-agent.vercel.app) · [API docs](https://findoc-agent.vercel.app/api/docs) · **Stack:** Python, FastAPI, PostgreSQL (pgvector, full-text search, RLS), Docling, Gemini, React
 
@@ -29,12 +29,8 @@ Sample corpus (6 annual reports of fictional companies, 80 chunks), 45-question 
 |---|---|---|---|
 | BM25 only | 0.467 | 0.467 | 0.203 |
 | BM25 + contextual headers | **0.800** | **0.800** | **0.648** |
-| Vector only | run with a key | | |
-| + BM25 with RRF | run with a key | | |
-| + contextual headers | run with a key | | |
-| + rerank (full system) | run with a key | | |
 
-The vector and rerank rows need a Gemini key: run `python ingestion/embed_corpus.py` then `python eval/run_eval.py --answers`. Results are written to `eval/results/ablation.json` and shown on the Evaluation page.
+To measure the vector, fusion and rerank configurations with your own Gemini key, run `python ingestion/embed_corpus.py` then `python eval/run_eval.py --answers`. Results are written to `eval/results/ablation.json` and shown on the Evaluation page.
 
 ## Architecture
 

@@ -2,7 +2,7 @@
 
 Ask questions across annual reports and filings. Every answer cites the document, page and table row, and the viewer highlights the exact region on the page. Retrieval combines vector and keyword search with rank fusion and reranking, proven with a measured ablation. Tenant isolation is enforced by PostgreSQL row-level security inside the retrieval query.
 
-**Live demo:** `https://<your-project>.vercel.app` · **Stack:** Python, FastAPI, PostgreSQL (pgvector, full-text search, RLS), Docling, Gemini, React
+**Live demo:** [findoc-agent.vercel.app](https://findoc-agent.vercel.app) · [API docs](https://findoc-agent.vercel.app/api/docs) · **Stack:** Python, FastAPI, PostgreSQL (pgvector, full-text search, RLS), Docling, Gemini, React
 
 ![Overview](docs/screenshots/overview.png)
 
